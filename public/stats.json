@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-26T06:29:21.649Z",
+  "updatedAt": "2026-12-27T06:19:49.977Z",
   "github": {
     "username": "ayushpremrocks",
     "publicRepos": 28,
     "followers": 55,
     "stars": 5,
-    "contributions": 902,
+    "contributions": null,
     "topLanguages": [
       {
         "name": "JavaScript",
@@ -32,11 +32,8 @@
         "repos": 2
       }
     ],
-    "calendar": {
-      "start": "2025-12-21",
-      "levels": "01120140000133244112333112321134204021122300110000010000010010000001001100000002000111000000013000200120002100243310112021030201000000100001100004100000020001200041320202141101420031020100013001110001010001112300010000210022111221202334211221412102111232110111010111011101111211400110241311020201121021102121110110111001100200000000000400001010204002000020000200010010101"
-    },
-    "fetchedAt": "2026-12-26T06:29:21.649Z"
+    "calendar": null,
+    "fetchedAt": "2026-12-27T06:19:49.977Z"
   },
   "leetcode": {
     "username": "ayushpremrocks",
@@ -47,11 +44,11 @@
       "hard": 112
     },
     "totalQuestions": {
-      "easy": 982,
-      "medium": 2166,
-      "hard": 1004
+      "easy": 983,
+      "medium": 2168,
+      "hard": 1005
     },
-    "ranking": 70039,
+    "ranking": 70084,
     "rating": 1920,
     "maxRating": 1920,
     "globalRanking": 36547,
@@ -232,7 +229,7 @@
         "rating": 1920
       }
     ],
-    "fetchedAt": "2026-12-26T06:29:21.649Z"
+    "fetchedAt": "2026-12-27T06:19:49.977Z"
   },
   "codeforces": {
     "username": "ayushpremrocks",
@@ -400,7 +397,7 @@
         "rating": 1239
       }
     ],
-    "fetchedAt": "2026-12-26T06:29:21.649Z"
+    "fetchedAt": "2026-12-27T06:19:49.977Z"
   },
   "codechef": {
     "username": "ayushpremrocks",
@@ -516,6 +513,6 @@
         "rating": 1646
       }
     ],
-    "fetchedAt": "2026-12-26T06:29:21.649Z"
+    "fetchedAt": "2026-12-27T06:19:49.977Z"
   }
 }
